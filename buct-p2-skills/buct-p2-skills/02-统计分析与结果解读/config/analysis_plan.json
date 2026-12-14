@@ -1,0 +1,10 @@
+{
+  "_comment": "Optional explicit analysis plan. Only fill what the case states. The engine writes the plan it actually used into result.json.analysis_plan.",
+  "table": "iris",
+  "group": "species",
+  "outcomes": ["sepal_length", "petal_length", "sepal_width", "petal_width"],
+  "regression_target": null,
+  "alpha": 0.05,
+  "corrections": true,
+  "notes": "units and any paired/repeated structure should be stated here when the case declares them"
+}

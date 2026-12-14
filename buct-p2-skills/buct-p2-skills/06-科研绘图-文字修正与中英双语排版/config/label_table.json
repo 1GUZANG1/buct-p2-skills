@@ -1,0 +1,13 @@
+{
+  "_comment": "Correction / bilingual table template. The real case supplies its own table; this file documents the accepted shapes.",
+  "target_language": "both",
+  "labels": [
+    {"old": "Mitochodria", "zh": "线粒体", "en": "Mitochondria"},
+    {"old": "5 umol/L", "zh": "5 μmol/L", "en": "5 μmol/L"},
+    {"old": "Fig.1", "zh": "图 1", "en": "Fig. 1", "note": "numbering style"}
+  ],
+  "_alt_shapes": {
+    "translations": {"中文词": "English term"},
+    "bilingual": {"原文": {"zh": "中文", "en": "English"}}
+  }
+}

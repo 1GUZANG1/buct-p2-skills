@@ -1,0 +1,8 @@
+{
+  "_comment": "Object -> colour/asset mapping applied by SVG element id/class/data-name or documented label match. Fill from the case object descriptions.",
+  "objects": {
+    "example-object-A": {"color": "#0072B2", "asset": "asset-A"},
+    "example-object-B": {"color": "#D55E00", "asset": "asset-B"}
+  },
+  "note": "Only explicit mappings are applied; unmapped colours fall back to the stable palette order."
+}

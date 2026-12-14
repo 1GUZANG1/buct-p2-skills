@@ -1,0 +1,14 @@
+{
+  "_comment": "Reusable style profile. Fill from the case style requirements; values here are safe defaults.",
+  "font_family": "Arial",
+  "font_scale": 1.0,
+  "title_ratio": 1.6,
+  "base_font_size": 10,
+  "text_color": "#1a1a1a",
+  "stroke_color": "#1a1a1a",
+  "stroke_width": 1.2,
+  "background": "#ffffff",
+  "palette": ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#F0E442", "#56B4E9", "#E69F00", "#000000"],
+  "enforce_palette": true,
+  "line_width_unify": true
+}
